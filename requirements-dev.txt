@@ -1,2 +1,0 @@
--r requirements-streamlit.txt
-pytest>=8.3.5
