@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: holt-winters-gorontalo
+    runtime: docker
+    plan: free
+    autoDeploy: true
+    healthCheckPath: /_stcore/health

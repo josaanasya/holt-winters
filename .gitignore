@@ -1,0 +1,21 @@
+# Python & environments
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Streamlit & IDE
+.streamlit/secrets.toml
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Output / temporary files & local history DB
+*.xlsx
+*.log
+data/*.db
+*.db

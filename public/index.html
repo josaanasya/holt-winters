@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Holt-Winters Forecasting</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+  <link rel="stylesheet" href="/styles.css" />
+  <script src="https://cdn.plot.ly/plotly-2.35.2.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" defer></script>
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <div class="container">
+    <!-- Brand Header -->
+    <header class="topbar">
+      <div class="brand">
+        <span class="logo-badge">HW</span>
+        <div>
+          <div class="logo-text">Holt-Winters</div>
+          <div class="logo-sub">Peramalan Deret Waktu Bulanan</div>
+        </div>
+      </div>
+      <span class="top-pill">Triple Exponential Smoothing</span>
+    </header>
+
+    <!-- Animated Pill Navbar -->
+    <nav class="navbar" id="navbar" aria-label="Menu Utama">
+      <button class="nav-pill active" data-page="Dashboard">Dashboard</button>
+      <button class="nav-pill" data-page="Data">Data</button>
+      <button class="nav-pill" data-page="Prediksi">Prediksi</button>
+      <button class="nav-pill" data-page="Perhitungan">Perhitungan</button>
+      <button class="nav-pill" data-page="Evaluasi">Evaluasi</button>
+      <button class="nav-pill" data-page="Riwayat">Riwayat</button>
+      <button class="nav-pill" data-page="Unduh">Unduh</button>
+    </nav>
+
+    <!-- Alert / Toast -->
+    <div id="toast" class="toast hidden"></div>
+    <div id="global-alert" class="alert-box hidden"></div>
+
+    <!-- Main Dynamic Page Content -->
+    <main id="main-content"></main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <span><strong>Holt-Winters Forecasting</strong></span>
+      <span>Data contoh: Penumpang berangkat bandara Provinsi Gorontalo (Jan 2015 – Des 2019, BPS / Portal Data Indonesia)</span>
+    </footer>
+  </div>
+</body>
+</html>
